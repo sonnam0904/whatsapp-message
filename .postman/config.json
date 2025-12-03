@@ -1,0 +1,16 @@
+{
+  "workspace": {
+    "id": "fab7adbc-0d66-4987-8218-7a4c9f444995"
+  },
+  "entities": {
+    "collections": [
+      "../postman/collections/Whatsapp business messsage.postman_collection.json"
+    ],
+    "environments": [
+      "../postman/environments/Whatsapp business message.postman_environment.json"
+    ],
+    "specs": [],
+    "flows": [],
+    "globals": []
+  }
+}

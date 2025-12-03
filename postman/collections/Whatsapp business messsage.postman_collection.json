@@ -1,0 +1,114 @@
+{
+  "info": {
+    "_postman_id": "1a50e689-0d50-46bd-89fd-74caca5a9e5d",
+    "name": "Whatsapp business messsage",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get list template message",
+      "id": "8dbfff16-63f6-49f7-880d-5cb979ce92e6",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{app_token}}"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/{{waid}}/message_templates?status=approved",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "{{waid}}",
+            "message_templates"
+          ],
+          "query": [
+            {
+              "key": "status",
+              "value": "approved"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Send messsage template",
+      "id": "cfc91785-9dc4-4cc6-8fff-8a3f4b78cab4",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{app_token}}",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"messaging_product\": \"whatsapp\",\n  \"to\": \"84972227047\",\n  \"type\": \"template\",\n  \"template\": {\n    \"name\": \"sample_shipping_confirmation\",\n    \"language\": { \"code\": \"en_US\" },\n    \"components\": [\n        {\n            \"type\": \"body\",\n            \"parameters\": [\n                {\n                    \"type\": \"text\",\n                    \"text\": \"THREE\"\n                }\n            ]\n        }\n    ]\n  }\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/{{phone_number_id}}/messages",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "{{phone_number_id}}",
+            "messages"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get list numbers",
+      "id": "b36b2c14-ee75-4353-92c1-da5d15cef9fd",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{app_token}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/{{waid}}/phone_numbers",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "{{waid}}",
+            "phone_numbers"
+          ]
+        }
+      }
+    },
+    {
+      "name": "sonnnnnn",
+      "id": "539f815d-314f-4838-9a9f-a4c6b5bd6a98",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "sss",
+          "host": [
+            "sss"
+          ]
+        }
+      }
+    }
+  ]
+}
